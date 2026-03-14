@@ -1,0 +1,7 @@
+{
+  "name": "HandyManJa",
+  "description": "Jamaica’s On-Demand Workforce & Property Services Network. Verified help, dispatched fast, managed end-to-end.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
